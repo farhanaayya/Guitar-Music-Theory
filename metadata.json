@@ -1,0 +1,8 @@
+{
+  "name": "Treble Clef Music Adventure",
+  "description": "Interactive ANZCA Grade One Music Theory Challenge for guitar students with real treble clef notation, eight theory games, team battles, 45-minute classroom sessions, and mock examinations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
